@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#12111a">
+  <meta name="description" content="葛梦轩的个人作品集，记录西交利物浦大学的学习生活、软件开发、AI 项目和研究。">
+  <title>葛梦轩 · Mengxuan Ge</title>
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="preload" as="image" href="assets/studio.webp?v=4">
+  <link rel="stylesheet" href="styles.css?v=8">
+  <script defer src="script.js?v=8"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+    <symbol id="medal" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6.6"/><path d="m8 14-2 7 4-1 2 2 1-6m3-2 2 7-4-1-1 1"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-6-6 6 6-6 6"/></symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1zm0 0v14"/></symbol>
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.5" ry="9.5"/><path d="M2.5 12h19"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path d="M9 22v-3c-4 1-4-2-6-2m12 5v-4c0-1-.3-1.5-1-2 4-.5 7-2 7-7 0-1.5-.5-3-1.6-4 .3-1 .3-2-.2-3-1 0-2 .3-3.6 1.3a14 14 0 0 0-7.2 0C7 2.3 6 2 4.8 2c-.5 1-.5 2-.2 3A6 6 0 0 0 3 9c0 5 3 6.5 7 7-.7.5-1 1-1 2v1"/></symbol>
+  </svg>
+  <header>
+    <a class="signature" href="#home">Mengxuan Ge</a>
+    <nav id="nav"></nav>
+    <div class="tools">
+      <button id="language"><svg><use href="#globe"/></svg><span>EN</span></button>
+      <button id="sound" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M12 4 6 9H2v6h4l6 5z"/><path class="mute" d="m16 10 5 5m-5 0 5-5"/><path class="wave" d="M16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></svg></button>
+      <button id="theme"><svg viewBox="0 0 24 24"><path d="M20.6 14.2A9 9 0 0 1 9.8 3.4 9.1 9.1 0 1 0 20.6 14.2Z"/></svg></button>
+      <button class="resume" aria-haspopup="dialog"><span data-en="Résumé">简历</span><svg class="up"><use href="#arrow"/></svg></button>
+      <button id="menu" aria-controls="nav" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></svg></button>
+    </div>
+    <div class="progress"></div>
+  </header>
+  <main>
+    <section id="home">
+      <div class="scene">
+        <img class="cover" alt="" src="assets/studio.webp?v=4" fetchpriority="high">
+        <div class="dust" aria-hidden="true"></div>
+        <a class="pin books" href="#learn"><b>Student</b><span data-en="Bookshelf">学习书架</span></a>
+        <a class="pin desk" href="#work"><b>Professional</b><span data-en="Work files">实习档案</span></a>
+        <a class="pin prints" href="#create"><b>Creator</b><span data-en="Projects">项目手记</span></a>
+        <a class="pin notes" href="#research"><b>Researcher</b><span data-en="Research">研究笔记</span></a>
+      </div>
+      <div class="intro">
+        <p class="greeting">Hi, I'm</p>
+        <h1 data-en="Mengxuan Ge">葛梦轩</h1>
+        <svg class="ink" viewBox="0 0 220 15" aria-hidden="true"><path d="M2 12Q84-3 218 6C142 5 76 9 34 13"/></svg>
+        <p class="school" data-en="Information and Computing Science · XJTLU">西交利物浦大学 · 信息与计算科学</p>
+        <p class="bio" data-en="I write code, do research and join hackathons. I study reinforcement learning and language models to understand how agents learn, reason and improve.">我喜欢写代码、做研究，也参加黑客松。最近在研究强化学习和大语言模型，好奇智能体如何学习、推理和自我改进。</p>
+        <div class="actions"><a href="#learn" class="primary"><svg><use href="#book"/></svg><span data-en="Open book">翻开作品集</span><svg><use href="#arrow"/></svg></a><a href="https://github.com/suuqilayyy" target="_blank" rel="noreferrer"><svg><use href="#github"/></svg>GitHub</a></div>
+      </div>
+      <div class="bottom"><span>SUZHOU, CN</span><a href="#learn"><svg viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></svg><span data-en="Scroll to explore">向下探索</span></a><span>PORTFOLIO &nbsp; / &nbsp; 2026</span></div>
+    </section>
+    <section id="reader" tabindex="-1">
+      <div class="volume">
+        <div class="spread" id="spread"></div>
+        <div class="pager"><button id="previous"><svg><use href="#arrow"/></svg><span data-en="Previous">上一页</span></button><div id="pages"></div><button id="next"><span data-en="Next">下一页</span><svg><use href="#arrow"/></svg></button></div>
+      </div>
+    </section>
+    <footer><span>© 2026 Mengxuan Ge</span><a href="mailto:mail.mengxuange@gmail.com">mail.mengxuange@gmail.com</a><a href="#home" data-en="Back to cover ↑">回到封面 ↑</a></footer>
+  </main>
+  <dialog aria-labelledby="cv-title"><form method="dialog"><button id="close">×</button></form><h2 id="cv-title" data-en="Résumé · Chinese PDFs">我的简历</h2><a href="assets/resume-product.pdf" target="_blank" rel="noreferrer" data-en="AI Product Management ↗">AI 产品经理实习版 ↗</a><a href="assets/resume-software.pdf" target="_blank" rel="noreferrer" data-en="Software Engineering ↗">全栈开发与 AI 应用版 ↗</a></dialog>
+  <dialog id="award-gallery" aria-labelledby="gallery-title">
+    <form method="dialog"><button class="dismiss" aria-label="关闭" autofocus>×</button></form>
+    <h2 id="gallery-title" data-en="Certificates &amp; honors">竞赛与荣誉</h2>
+    <div class="gallery-grid"></div>
+  </dialog>
+  <dialog id="certificate" aria-labelledby="certificate-title">
+    <form method="dialog"><button class="dismiss" aria-label="关闭" autofocus>×</button></form>
+    <div class="viewer-image"><img alt=""></div>
+    <div class="viewer-caption">
+      <button data-step="-1"><svg><use href="#arrow"/></svg></button>
+      <div aria-live="polite"><h3 id="certificate-title"></h3><p></p></div>
+      <button data-step="1"><svg><use href="#arrow"/></svg></button>
+    </div>
+  </dialog>
+  <dialog id="report" aria-labelledby="report-title">
+    <form method="dialog"><button class="dismiss" aria-label="关闭" autofocus>×</button></form>
+    <h2 id="report-title"></h2>
+    <div class="report-sheet" tabindex="0"><img alt=""></div>
+    <div class="report-bar">
+      <button data-page="-1" aria-label="上一页"><svg><use href="#arrow"/></svg></button>
+      <output aria-live="polite"></output>
+      <button class="report-zoom" aria-pressed="false" data-en="Zoom">放大</button>
+      <button data-page="1" aria-label="下一页"><svg><use href="#arrow"/></svg></button>
+    </div>
+  </dialog>
+  <dialog id="study" aria-labelledby="paper-title">
+    <form method="dialog"><button class="dismiss" aria-label="关闭" autofocus>×</button></form>
+    <div class="paper-content"></div>
+  </dialog>
+  <dialog id="evidence" aria-labelledby="evidence-title">
+    <form method="dialog"><button class="dismiss" aria-label="关闭" autofocus>×</button></form>
+    <figure><img alt=""><figcaption id="evidence-title"></figcaption></figure>
+  </dialog>
+  <div role="status" class="sr"></div>
+</body>
+</html>

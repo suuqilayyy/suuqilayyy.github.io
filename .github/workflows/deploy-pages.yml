@@ -1,0 +1,44 @@
+name: Deploy portfolio to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out website
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Prepare public files
+        run: |
+          mkdir -p public/assets
+          cp index.html script.js styles.css public/
+          cp assets/{hero-anime,studio,bookshelf,paper,storybox,voice}.webp public/assets/
+          cp assets/{mark.svg,resume-product.pdf,resume-software.pdf} public/assets/
+          cp -R assets/{awards,campus,projects,reports} public/assets/
+          cp assets/{caveat,mashanzheng}{.woff2,-OFL.txt} public/assets/
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Upload isolated portfolio
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: public
+      - name: Deploy Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
